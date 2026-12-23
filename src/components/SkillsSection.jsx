@@ -6,21 +6,31 @@ const skills = [
   { name: "Python", level: 80, category: "programming" },
   { name: "JavaScript", level: 65, category: "programming" },
   { name: "SQL", level: 65, category: "programming" },
+  { name: "Data Structures & Algorithms", level: 70, category: "programming" },
 
   // Web Development
-  { name: "HTML", level: 75, category: "web" },
-  { name: "CSS", level: 70, category: "web" },
-  { name: "Flask", level: 70, category: "web" },
+  { name: "HTML", level: 80, category: "web" },
+  { name: "CSS", level: 75, category: "web" },
+  { name: "React", level: 70, category: "web" },
+  { name: "Tailwind CSS", level: 70, category: "web" },
+  { name: "TypeScript", level: 50, category: "web" },
+  { name: "Flask", level: 55, category: "web" },
+  { name: "REST API Integration", level: 60, category: "web" },
 
   // AI & ML
   { name: "Machine Learning", level: 75, category: "AIML" },
   { name: "Scikit-learn", level: 75, category: "AIML" },
   { name: "TensorFlow", level: 65, category: "AIML" },
+  { name: "Computer Vision", level: 70, category: "AIML" },
+  { name: "OpenCV", level: 70, category: "AIML" },
+  { name: "MediaPipe", level: 70, category: "AIML" },
 
   // Tools
-  { name: "GitHub", level: 75, category: "tools" },
+  { name: "Git & GitHub", level: 75, category: "tools" },
+  { name: "VS Code", level: 85, category: "tools" },
   { name: "Streamlit", level: 75, category: "tools" },
   { name: "Flutter", level: 65, category: "tools" },
+  { name: "Vercel & Render", level: 65, category: "tools" },
   { name: "Communication Skills", level: 85, category: "tools" },
 ];
 
@@ -54,10 +64,10 @@ export const SkillsSection = () => {
                 "px-5 py-2 rounded-full transition-colors duration-300 capitalize",
                 activeCategory === category
                   ? "bg-primary text-primary-foreground"
-                  : "bg-secondary/70 text-forefround hover:bd-secondary"
+                  : "bg-secondary/70 text-foreground hover:bg-secondary"
               )}
             >
-              {category}
+              {category === "AIML" ? "AI & ML" : category}
             </button>
           ))}
         </div>

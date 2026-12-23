@@ -21,10 +21,11 @@ export const HeroSection = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            B.Tech graduate in Computer Science Engineering with specialization
-            in Artificial Intelligence and Machine Learning. Passionate about
-            software development, AI/ML, and building practical applications
-            that solve real-world problems.
+            Currently pursuing an M.Tech in Computer Science and Engineering
+            with a specialization in Software Engineering at Presidency
+            University, Bengaluru. Passionate about Python, frontend
+            development, AI/ML, and building innovative, user-centric
+            software solutions.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">

@@ -100,7 +100,7 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium">Location</h4>
                   <p className="text-muted-foreground">
-                    Madurai, Tamil Nadu, India
+                    Bengaluru, Karnataka, India
                   </p>
                 </div>
               </div>
